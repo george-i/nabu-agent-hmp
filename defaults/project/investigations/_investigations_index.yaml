@@ -1,0 +1,6 @@
+# Find incident history by affected_workflows before reading individual reports.
+schema_version: 1
+rules_file: nabu-agent-hmp/investigations/_investigations_rules.md
+# Map stable incident IDs to file, title, status and affected_workflows.
+investigations: {}
+

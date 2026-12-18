@@ -1,0 +1,7 @@
+# Reviewed workflows only. Paths are relative to the backend project root.
+schema_version: 1
+rules_file: nabu-agent-hmp/workflows/_workflows_rules.md
+# Map stable workflow IDs to file, title, version and ordered steps.
+# For executable workflows the step names must match backend operation bindings.
+workflows: {}
+
